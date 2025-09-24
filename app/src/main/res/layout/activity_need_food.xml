@@ -1,0 +1,81 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF3E0"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Request Food"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp"/>
+
+        <EditText
+            android:id="@+id/editPersonName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your Name"
+            android:inputType="textPersonName"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/editContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contact Number"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/editFoodNeeded"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Food Needed (e.g. Meals, Rice)"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:id="@+id/txtQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quantity: 0"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginTop="18dp"/>
+
+        <SeekBar
+            android:id="@+id/seekQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:max="50"/>
+
+        <Button
+            android:id="@+id/btnRequestFood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Request Food"
+            android:backgroundTint="#FF9800"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="30dp"/>
+    </LinearLayout>
+</ScrollView>
